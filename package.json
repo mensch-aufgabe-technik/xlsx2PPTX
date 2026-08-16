@@ -1,0 +1,40 @@
+{
+  "name": "xlsx2pptx",
+  "version": "1.0.0",
+  "description": "Erzeugt aus einer Excel-Datei eine PPTX (1 Zeile = 1 Folie) auf Basis eines Templates mit {{platzhaltern}}.",
+  "license": "MIT",
+  "author": "Managentis GmbH (https://managentis.com)",
+  "homepage": "https://github.com/mensch-aufgabe-technik/xlsx2PPTX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mensch-aufgabe-technik/xlsx2PPTX.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mensch-aufgabe-technik/xlsx2PPTX/issues"
+  },
+  "keywords": [
+    "xlsx",
+    "pptx",
+    "powerpoint",
+    "excel",
+    "template",
+    "slides"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "xlsx2pptx": "xlsx2PPTX.js"
+  },
+  "scripts": {
+    "start": "node xlsx2PPTX.js",
+    "example": "node xlsx2PPTX.js examples/beispiel.xlsx examples/template.pptx",
+    "example:prozess": "node xlsx2PPTX.js examples/beispiel-prozess.xlsx examples/beispiel-prozess-template.pptx"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.50.0",
+    "pizzip": "^3.1.7",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}

@@ -1,0 +1,20 @@
+node_modules/
+output_pptx/
+.npm
+logs
+*.log
+.DS_Store
+.DS_STORE
+.claude/
+
+# Eingabe- und Templatedateien bleiben lokal
+*.xlsx
+*.pptx
+
+# Beispiele werden bewusst mitgeliefert
+!examples/*.xlsx
+!examples/*.pptx
+
+# Lokale Arbeitsdatei, nicht veröffentlichen
+CLAUDE.md
+CLAUDE.MD
